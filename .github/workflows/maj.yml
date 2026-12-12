@@ -1,0 +1,23 @@
+name: Monthly update
+on:
+  schedule:
+    - cron: '0 6 2 * *'   # le 2 de chaque mois, 06:00 UTC
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  maj:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - run: node scripts/maj.mjs
+      - name: Commit
+        run: |
+          git config user.name "NinjaScores"
+          git config user.email "contact@ninjascores.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "Bilan mensuel $(date -u +%Y-%m)"
+          git push
