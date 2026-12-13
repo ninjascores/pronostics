@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "NinjaScores Football Predictions Record"
+type: dataset
+authors:
+  - family-names: Mathis
+    given-names: Jules
+    affiliation: NinjaScores
+license: CC-BY-4.0
+url: "https://ninjascores.com/bilan-pronostics/"
+repository-code: "https://github.com/ninjascores/pronostics"
+keywords:
+  - football
+  - soccer
+  - predictions
+  - sports betting
+  - odds

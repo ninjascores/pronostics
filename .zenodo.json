@@ -1,0 +1,13 @@
+{
+  "title": "NinjaScores Football Predictions Record",
+  "upload_type": "dataset",
+  "description": "<p>Every football prediction published by <a href=\"https://ninjascores.com\">NinjaScores</a>, won or lost, one CSV file per month (since October 6, 2026). Nothing is removed after the match, so anyone can recount the hit rate.</p><p>Each row gives the match, competition, kick-off time (UTC), the prediction, decimal odds, a confidence score out of 10 (frequency of the outcome over the last 10 matches of the teams), the 90-minute score and the result. Methodology: <a href=\"https://ninjascores.com/notre-methode/\">ninjascores.com/notre-methode/</a>. Live record: <a href=\"https://ninjascores.com/bilan-pronostics/\">ninjascores.com/bilan-pronostics/</a>.</p>",
+  "creators": [{ "name": "Mathis, Jules", "affiliation": "NinjaScores" }],
+  "license": "cc-by-4.0",
+  "keywords": ["football", "soccer", "sports betting", "predictions", "odds", "sports analytics", "calibration"],
+  "related_identifiers": [
+    { "identifier": "https://ninjascores.com/bilan-pronostics/", "relation": "isSupplementTo", "resource_type": "dataset" },
+    { "identifier": "https://www.kaggle.com/datasets/ninjascores/ninjascores-football-predictions-record", "relation": "isIdenticalTo", "resource_type": "dataset" }
+  ],
+  "language": "eng"
+}

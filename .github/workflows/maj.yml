@@ -19,5 +19,14 @@ jobs:
           git config user.name "NinjaScores"
           git config user.email "contact@ninjascores.com"
           git add -A
-          git diff --cached --quiet || git commit -m "Bilan mensuel $(date -u +%Y-%m)"
+          if git diff --cached --quiet; then echo "rien=1" >> "$GITHUB_ENV"; else git commit -m "Bilan mensuel $(date -u +%Y-%m)"; fi
           git push
+      # 14/12/2026 : une release par mois -> Zenodo archive automatiquement une
+      # nouvelle version du jeu de données, avec son DOI.
+      - name: Release
+        if: env.rien != '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          MOIS=$(date -u -d "$(date -u +%Y-%m-01) -1 day" +%Y-%m)
+          gh release create "v$MOIS" --title "Bilan $MOIS" --notes "Pronostics réglés jusqu'à fin $MOIS. Football predictions record up to the end of $MOIS." || true
