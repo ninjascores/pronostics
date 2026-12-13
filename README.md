@@ -1,5 +1,7 @@
 # NinjaScores prediction record / Bilan des pronostics NinjaScores
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25162755.svg)](https://doi.org/10.5281/zenodo.25162755)
+
 **Every football and tennis prediction published by [NinjaScores](https://ninjascores.com), won or lost, one CSV file per month.**
 Nothing is removed after the match. Anyone can download the files and recount the hit rate.
 
